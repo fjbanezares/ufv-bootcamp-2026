@@ -90,6 +90,19 @@ def dream_level_1():
             # ======================================================================
 
 
+
+            # ==============================================================================
+            # ALUMNO: Sara Moreno Sáez
+            # REFLEXIÓN DE SCOPES:
+            # El uso de 'global' aquí permite alterar la variable 'x' de la realidad
+            # desde el Limbo, saltándose los niveles de sueño 1, 2 y 3.
+            # Por su parte, 'nonlocal' permite comunicarse con el nivel inmediatamente
+            # superior sin contaminar la realidad global exterior.
+            # En producción, abusar de 'global' genera efectos secundarios peligrosos
+            # porque una función oculta puede alterar el estado de todo el sistema.
+            # ==============================================================================
+
+
             def limbo():
                 global x  # Declare global first before using the name x in any way.
                 print(f"In Limbo, reality is: {x}")
